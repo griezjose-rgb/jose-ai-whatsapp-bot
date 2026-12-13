@@ -40,7 +40,7 @@ app.post("/webhook", async (req, res) => {
     const reply = `Hello! I'm Jose AI, your professional assistant. You said: ${incoming}`;
 
     await axios.post(
-      `https://graph.facebook.com/vXX.X/${PHONE_NUMBER_ID}/messages`,
+      `https://graph.facebook.com/v26.0./${PHONE_NUMBER_ID}/messages`,
       {
         messaging_product: "whatsapp",
         to: sender,
